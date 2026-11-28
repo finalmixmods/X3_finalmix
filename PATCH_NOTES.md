@@ -1,7 +1,138 @@
-# Mega Man X3 Co-op — prototype 0.31.7
+# Mega Man X3 Co-op — prototype 0.32
 
 A two-player patch for **Mega Man X3 (USA)** on the SNES. Player 1 is X (or Zero, see 0.30; switch any time with Select, see 0.31); **player 2 joins as Zero** on controller 2 (as X when player 1 is Zero).
 This is an early prototype. It is tested in the intro stage, all eight Maverick stages and their bosses, the four Doppler stages and their bosses (including the Maverick rematches, Dr. Doppler and Sigma), and the Ride Armors.
+
+0.32 adds **Sigma as a VS mode fighter** (against the CPU, or player 2 plays him, giant form included), **2P MAVERICK** (player 2 plays Bit, Byte, Vile or Dr. Doppler), **Zero's SABER style** with a saber technique for each of X's weapons, **the helmet's radar any time**, and player 2 joining a Zero Boss Rush as X. Everything from 0.31.7 is below the 0.32 sections.
+
+## New in 0.32: X VS SIGMA (the CPU's Sigma)
+
+- Title → **VS MODE** → **1P VS CPU** → **X VS SIGMA** → **YOU PLAY AS** X or ZERO → X's armor (X only) → arena → music.
+- Sigma (his first form) drops in on the right each round and fights as he does in the game: fireballs, the shield throw and his jump across the room.
+- His health is on the boss bar on the right, with his own icon. Both of you have 32.
+- Best of 3 rounds, as against Zero. He has his own lines after each round.
+
+## New in 0.32: 2P AS SIGMA (player 2 plays him)
+
+- Title → **VS MODE** → **2P AS SIGMA** → **YOU PLAY AS** X or ZERO → X's armor (X only) → arena → music.
+- As Zero, player 1 is the same Zero as in Boss Rush and the Zero story: his "Z" on the health bar, his buster and saber, and L/R (controller 1) for the black armor, which doubles his damage to Sigma and the giant. The round messages use his name.
+- Controller 2:
+
+| Button | Sigma does |
+|---|---|
+| Left / Right | Turns that way (while standing) |
+| Y | Fireballs, for as long as you hold it (up to 6 a go) |
+| A | Throws the shield, which flies out and comes back |
+| B | Jumps across the room the way he faces, firing on the way |
+
+- He doesn't walk (he doesn't in the game either): the jump is how he moves. Facing a wall right next to him, the jump is a hop on the spot.
+- A move plays to its end before the next one starts. Hold a button to go straight into it.
+- His shield stops X's shots from the front, as in the game.
+
+### The giant form
+
+- Pick the arena **SIGMA ROOM** (last page of the arena list, before RANDOM). It's Sigma's own room from the game.
+- In **2P AS SIGMA**, player 2 presses **L or R** while Sigma is standing: he turns into his giant form in about 2 seconds: the screen goes black, the giant fades in, and the fight goes on. (The game's own transformation takes 23 seconds; the explosions and the waits are cut.)
+- The giant starts with the health Sigma had left, not a full bar. Once per round, and there's no way back.
+- Controller 2 as the giant:
+
+| Button | The giant does |
+|---|---|
+| Y | Fires his missiles |
+| A | Fires the cannon (it aims high or low by where X is) |
+| B | Flies up, across to the other side, and slams down |
+
+- He also drops a mine every couple of seconds on his own, as in the game.
+- X hurts him the way the game has it: hit his head (jump or climb the walls).
+- It only works in SIGMA ROOM. His body is drawn with that room's background graphics, so in the other arenas L and R do nothing.
+- SIGMA ROOM is open to every VS mode. The gap in the middle of its floor is covered in VS mode (the story's room is unchanged).
+
+### The numbers
+
+- Sigma's body and shots take 4 off X (8 in the game; X's armor halves it as usual). The giant's body, missiles and parts too (his missiles are 14 in the game).
+- X's shots hurt him as they do in the game.
+
+## New in 0.32: 2P MAVERICK
+
+- **VS MODE → 2P MAVERICK** (under 2P AS SIGMA), then pick who player 2 plays: **BIT, BYTE, VILE or DR. DOPPLER**. Then player 1 picks X or Zero (and X's armor), the arena and the music, as with Sigma.
+- Each one fights with his own moves from the game. Player 2 turns him with Left/Right and picks his moves; holding a button goes on to the next move.
+  - **Bit:** Y ring shot, X fireballs, B dash.
+  - **Byte:** Y mine, B charge (he grabs you if he runs into you).
+  - **Vile:** starts in his Ride Armor. Y cannon, A punch, B leap, X the other cannon move. When the armor breaks he jumps out and stands until player 2 picks his first move on foot: Y shots, A paralyzer, B hop, X dash.
+  - **Dr. Doppler:** Y fireballs, B charge, A his shield (it soaks up shots and heals him).
+- The round is X's (or Zero's) when the Maverick's health runs out (for Vile, on foot); he explodes on the spot. Each has his own round and match lines.
+- Works in every arena.
+
+## New in 0.32: Zero's style, BUSTER or SABER
+
+- **GAME START → YOU PLAY AS → ZERO**, or **BOSS RUSH → YOU PLAY AS → ZERO**, then pick **ZERO STYLE: BUSTER or SABER** (in Boss Rush, then the difficulty).
+  - **BUSTER:** Zero as before: X's weapons come out as shots.
+  - **SABER:** Zero uses saber techniques with X's weapons instead of their shots. A tap of Y never fires the weapon (not even with too little energy for the technique, or in the air with a ground-only technique), and neither does a part charge; only a full charge let go fires the weapon's charged shot.
+- The game and Boss Rush played as Zero have the style (co-op Zero and VS are the same as before).
+- **Boss Rush in SABER style:** Zero has all eight weapons for his saber techniques from the first boss on, NORMAL and HARD, with the full 8 and 12 damage. They're on the pause screen too, to pick from like X's. Their energy is full at the start of each stage of the rush (and after a game over). They don't count as won: the rush still goes by the Mavericks you beat, and the weapon-get screens play as usual. The dialogue is the Zero version too ("We meet again Zero..."), as in the game played as Zero. **L/R switch weapons, so there's no black armor in SABER style;** BUSTER style is the Zero rush as before (no weapons, L/R for the black armor).
+- **No saber techniques while player 2 is in.** When X joins, Zero goes back to his buster (as X does when Zero joins), so his normal saber, buster and charged shots still work. The techniques' saber arcs are drawn from the same sprite memory as player 2's X and his shots, and there's no room to move them, so in co-op they'd scramble on screen. Once player 2 drops out, Zero can pick his weapons and use the techniques again.
+
+### Saber techniques (SABER style, Y with a weapon picked)
+
+- **Acid Burst → saber throw:** Zero throws his saber; it spins out in front of him and comes back to his hand, hitting everything on the way. He stays put, facing the same way, until he catches it.
+- **Parasitic Bomb → cyclone:** Zero spins three times along the ground, the saber circling him (in the air: across at his height, once a jump). Its arcs are big (1.4 times Spinning Blade's spin), and it hits all the way out to the saber's tip, all around him (about 58 px in front and behind, 60 up), enough to catch Kaiser Sigma's head.
+- **Triad Thunder → rising uppercut:** a low slash, then up into the air with a rising arc, turning around.
+- **Spinning Blade → spinning slash:** Zero rises spinning, the saber circling him (on the ground or in the air). It lifts him once a jump: spin again before landing and he spins without rising.
+- **Ray Splasher → triple slash:** three ground slashes in a row.
+- **Gravity Well → ground stab:** Zero raises the saber, then drives it into the ground; the shockwave hits low on both sides, and dust spreads out along the ground to show how far it reaches.
+- **Frost Shield → diving stab:** in the air, Zero hangs for a moment, then dives straight down saber first. Its icicle is long (drawn and hitting about 24 px further down than the sprite sheet's), so you can hit a boss from above and stay clear of it.
+- **Tornado Fang → dashing slash:** a low slash, dashing along the ground, or through the air at his height (like an air dash; once a jump, as he has to land before the next). It breaks the blocks the Tornado Fang shot breaks.
+- They work standing, running or dashing (Frost Shield's in the air).
+- **Damage:** a technique hits for **8**, or **12** where its weapon is the target's weakness (a weapon the game's damage table makes clearly stronger against that target: at least double what most other weapons do. Every Maverick's classic weakness counts, e.g. Ray Splasher's slashes on Gravity Beetle and Frost Shield's dive on Toxic Seahorse; a few bosses have a second one, e.g. Blast Hornet also takes 12 from Spinning Blade. Regular enemies and most mid-stage bosses have no weakness: 8 from every technique). Where the saber doesn't hurt the target at all, the technique doesn't either. In the story bosses take 2/3 of every hit as before, so that's about 5 and 8 on a story boss; Boss Rush gives the full 8 and 12.
+- Each costs about 2 units of the weapon's energy (Ray Splasher's three slashes about 4).
+- The new saber frames (uppercut, dashing slash, diving stab, spinning slash, ground stab) come from the "Zero (X3, Expanded)" sprite sheet on The Spriters Resource, by **hansungkee** (contributors: Justin3009, Maverick Blue Warrior). Mega Man X © Capcom.
+
+## New in 0.32: the helmet's radar, any time
+
+- With the **helmet part**, press **Start**, then **Select** on the pause screen (a sound plays; Select again cancels it), and close the pause screen: X or Zero does the helmet's radar right there, the dimmed screen with the stage's map and its hidden items, as when a stage starts. **Y** ends it, as at the start.
+- It waits until he's on his feet (standing, walking or running) and nothing else is holding him, then starts. A hit before or during it cancels it, as at the start of a stage.
+- The eight Mavericks' stages only (the ones with a map), in the game (not Boss Rush or VS). Without the helmet, Select does nothing.
+- (R on the pause screen still shows the armor page, and L still calls the computer Zero.)
+
+## New in 0.32: Boss Rush as Zero, player 2 joins as X
+
+- In **BOSS RUSH → ZERO**, press **Start on controller 2** to join as X, as in the game played as Zero: plain X in his own colors (no armor parts), with his own "X" health bar next to Zero's "Z".
+- He drops out and rejoins the same way as in co-op (Start again after he goes down).
+- Zero alone plays the same as before if nobody joins.
+
+## New in 0.32: smaller changes
+
+- **Ride Armor drill (VS secret):** with the K Ride Armor secret (Select on the VS MODE screen, then 1P VS CPU), the armor's charged attack now hurts: the drill takes 6 (the punch takes 4). Before, the needles came out but did nothing. Works in X VS ZERO, ZERO VS X and YOU VS BOTH. Black Zero's double damage is for Zero on foot only: in the Ride Armor, the punch and drill stay 4 and 6.
+- **PASS WORD screen:** A now lowers the number in a box (Y still raises it).
+
+## Fixed in 0.32
+
+- **Kaiser Sigma was brown instead of red** (2P AS SIGMA, X VS SIGMA, and the end of Boss Rush). Sigma's room was entered without the room's own colors, which the elevator sets in the original game; it now gets them, and Kaiser is red again.
+- **The ending as Zero shows X with him.** Played as Zero (the game or Boss Rush), X now comes to save Zero at the end and stands on the floor beside him; in the scene watching the lab blow up and in the credits, X stands and runs with Zero (it was two Zeros, the player's drawn wrong).
+- **A Maverick's graphics no longer scramble after the pause screen in Boss Rush.** In a rush stage with several Mavericks, closing the pause screen showed the one you're fighting as a jumble of another's pieces for about half a second. Its graphics now load before the screen comes back.
+- **The credits' last pages are back** (SIGMA, SIGMA VIRUS, MEGAMAN X, AND YOU). Since 0.31 they showed the VS mode round messages ("Round 1 is mine!") instead, because those messages took the same slots; now they're used only in VS mode.
+- **Fixes found while testing the new features:** Zero no longer moonwalks after the saber throw or the ground stab; air saber moves no longer cancel at once when Y is pressed on the frame B is let go; Sigma's fireballs in VS mode no longer come out as blanks or fail to split; 2P AS VILE's Ride Armor no longer sinks into the floor of the higher arenas; Vile out of his Ride Armor no longer comes out with the arena's own Maverick's graphics (garbled, or all white), and no longer makes his first move on foot by himself; 2P MAVERICK's Bit no longer dashes nonstop after one B, and Dr. Doppler no longer follows his shield with a move of his own; in the game played as Zero, Mosquitus (Doppler stage 2) goes down as he does for X, instead of falling on Zero and turning the player into X; Zero alone in the sunset scene after the ending no longer stands in the ground; in the SIGMA ROOM arena, VS mode no longer mistakes every match for YOU VS BOTH (the room's loading overwrote that setting), which showed X when you'd picked Zero and crashed the Ride Armor secret's opening dialog; PASS WORD as Zero in SABER style no longer freezes on a black screen; Start no longer opens the pause screen during a 2P MAVERICK round (as in the other VS modes); SABER style left over from a GAME START no longer carries into Boss Rush or VS mode.
+
+## Known limits in 0.32
+
+- No Ride Armor secret and no YOU VS BOTH with Sigma: they use the same sprite memory he does.
+- No pre-fight dialogue with Sigma or the 2P Mavericks: the round starts when the health bar is full.
+- In Buffalo's wide arena the camera stays between X and Sigma.
+- The CPU's Sigma (X VS SIGMA) doesn't transform.
+- No saber techniques while player 2 is in (see above).
+
+## 0.32: tested in the emulator
+
+- A release sweep on the final ROM: every stage start (intro, the eight Maverick stages, the four Doppler stages) as X alone, X with player 2's Zero, Zero (SABER style) alone and Zero with player 2's X, with and without deaths; every title menu item that starts a game or a mode (all Boss Rush, VS and Sigma choices); 2P MAVERICK with each Maverick, as X and as Zero; and Boss Rush through Dr. Doppler in five setups (X, gold X on HARD with player 2, Zero BUSTER, Zero SABER, Zero SABER on HARD with player 2). About 1.1 million frames (5 hours of play) with no crash, freeze or runaway code.
+- Full three-round matches with Sigma and the giant form in their arenas, X winning and Sigma winning, played through to the title.
+- The saber techniques' damage against every Maverick, Bit, Byte, Vile, Dr. Doppler, Sigma, Kaiser Sigma and the mid-stage bosses.
+- Not tested on real hardware.
+
+## 0.32: how it's built
+
+- Sigma: `src/vssigma.asm`. Each round his graphics are loaded with the game's in-stage loader on his own stage's set, and he's set up in an enemy slot the way Boss Rush's final chain brings a boss into another room (`ChainLoadL`, `ChainSpawn` in `chain.asm`). He places himself by the camera, so every arena works; where he lands uses the arena's floor height. `$1F1F` points at him, which turns on the game's boss bar. Hits are the game's own both ways.
+- Zero's SABER style and the techniques: `src/ztech.asm`, with the saber frames in `src/ztech_gfx.asm` (made by `tools/build_gfx2.py`).
+- Built with `-DVsSigma=1` (`build/coop_sigma.sfc`); `build.sh` builds it.
 
 0.31 adds **switching between X and Zero anywhere with Select**, **Zero riding the Ride Armors** (in the story and in VS mode), and a **VS mode secret: you start every round in the K (Kangaroo) Ride Armor**. Everything else is the same as 0.30 (below).
 
