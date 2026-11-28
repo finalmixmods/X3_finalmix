@@ -13,20 +13,20 @@ If your file is 2,097,664 bytes, it has a 512-byte header. Remove the header fir
 
 ## 2. Apply the patch
 
-Download `MMX3_Coop_v0.31.7.bps` from the [Releases](../../releases) page, then use one of these:
+Download `MMX3_Coop_v0.32.bps` from the [Releases](../../releases) page, then use one of these:
 
 ### In your browser (easiest)
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 2. For **ROM file**, choose your Mega Man X3 ROM. The page shows its CRC32, so you can check step 1 here.
-3. For **Patch file**, choose `MMX3_Coop_v0.31.7.bps`.
+3. For **Patch file**, choose `MMX3_Coop_v0.32.bps`.
 4. Click **Apply patch** and save the new file.
 
 ### On your computer
 
 1. Download [Flips](https://github.com/Alcaro/Flips) (Windows, Linux; Mac users can use Rom Patcher JS).
 2. Open Flips and click **Apply Patch**.
-3. Pick `MMX3_Coop_v0.31.7.bps`, then your ROM.
+3. Pick `MMX3_Coop_v0.32.bps`, then your ROM.
 4. Choose where to save the patched game.
 
 Keep your original ROM. Patching makes a new file and doesn't change the original.
@@ -52,8 +52,12 @@ For co-op, set up two controllers (or a controller and keyboard) as player 1 and
 | Player 2 joins as Zero (as X in a Zero game) | Press **Start on controller 2** during a stage |
 | Player 2 leaves | **Select on controller 2** (no life lost) |
 | Computer helper (Zero, or X in a Zero game) | Pause with **Start**, press **L**. Press **L** in the pause menu again to send him away |
-| Zero's black armor (double damage) | **L or R** on Zero's controller (co-op, Boss Rush, VS). In a Zero game he earns black with his armor parts instead |
+| Zero's black armor (double damage) | **L or R** on Zero's controller (co-op, Boss Rush in BUSTER style, VS). In a Zero game he earns black with his armor parts instead |
 | Zero's weapons (Zero game, solo only) | **L / R** |
+| Zero's style (Zero game, Boss Rush as Zero) | Pick **BUSTER** or **SABER** after choosing ZERO |
+| Zero's saber techniques (SABER style, solo) | Pick a weapon with **L / R**, then **Y** (Frost Shield's in the air) |
+| Helmet radar (with the helmet part, Maverick stages) | Pause with **Start**, press **Select**, close the pause screen. **Y** ends it |
+| 2P AS SIGMA, 2P MAVERICK | **VS MODE** on the title. Controller 2's buttons for each are in the README |
 | Switch between X and Zero | **Select on controller 1** in a stage (the partner switches too) |
 | Auto-charge on/off | **X** on either controller |
 | Boss Rush, VS mode | On the title menu (VS mode: pick the arena and the music after the players). **B** goes back a menu |
