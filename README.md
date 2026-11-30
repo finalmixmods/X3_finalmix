@@ -57,7 +57,7 @@ For co-op, set up two controllers (or a controller and keyboard) as player 1 and
 | Zero's style (Zero game, Boss Rush as Zero) | Pick **BUSTER** or **SABER** after choosing ZERO |
 | Zero's saber techniques (SABER style, solo) | Pick a weapon with **L / R**, then **Y** (Frost Shield's in the air) |
 | Helmet radar (with the helmet part, Maverick stages) | Pause with **Start**, press **Select**, close the pause screen. **Y** ends it |
-| 2P AS SIGMA, 2P MAVERICK | **VS MODE** on the title. Controller 2's buttons for each are in the README |
+| 2P AS SIGMA, 2P MAVERICK | **VS MODE** on the title. Controller 2's buttons for each are in the PATCH_NOTES |
 | Switch between X and Zero | **Select on controller 1** in a stage (the partner switches too) |
 | Auto-charge on/off | **X** on either controller |
 | Boss Rush, VS mode | On the title menu (VS mode: pick the arena and the music after the players). **B** goes back a menu |
